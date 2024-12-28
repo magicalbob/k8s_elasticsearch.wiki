@@ -32,8 +32,7 @@
 
 To get health use route `/_cluster/health`:
 
-    curl -L http://elasticsearch.ellisbs.co.uk/_cluster/health |
-      jq .
+    curl -L 'http://elasticsearch.ellisbs.co.uk/_cluster/health?pretty'
 
 Returns JSON like this:
 
@@ -56,3 +55,5 @@ Returns JSON like this:
   "active_shards_percent_as_number": 100.0
 }
 ```
+
+**Note**: `pretty` removes need to use `jq` for formatting.
